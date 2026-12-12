@@ -19,5 +19,4 @@
 
 ## 自行编译
 
-安装 Zig 0.14.1 后，在项目目录运行 `build.cmd`。图标已随源码提供，运行 `python icons.py` 可重新生成。
-
+安装 Zig 0.14.1 后，在项目目录运行 `build.cmd`。托盘图标和生成脚本都在 [icons/](icons/) 中。需要重新生成图标时，在项目根目录运行 `python icons/icons.py`。

@@ -1,3 +1,4 @@
+from pathlib import Path
 import struct, math
 def sphere(n,base):
     data=bytearray()
@@ -19,5 +20,4 @@ for name,color in [('gray',(126,133,143)),('white',(239,245,252)),('blue',(106,1
         data=sphere(n,color)
         header+=struct.pack('<BBBBHHII',n,n,0,0,1,32,len(data),6+16*len(sizes)+len(body))
         body+=data
-    open(name+'.ico','wb').write(header+body)
-
+    Path(__file__).with_name(name+'.ico').write_bytes(header+body)
